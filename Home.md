@@ -11,7 +11,7 @@ Plugin for localizing projects in Unity using Google Tables. It can translate Te
 7. Validation of translations
 
 ## Wiki contents
-1. Installation and configuration
+1. [Installation and configuration](https://github.com/RodionLodza/SimpleLocalization/wiki/Installation-and-configuration)
 2. Customize download behavior
 3. Customize build behavior
 4. How to translate components
