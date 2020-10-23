@@ -17,4 +17,4 @@ Plugin for localizing projects in Unity using Google Tables. It can translate Te
 4. [How to translate text components](https://github.com/RodionLodza/SimpleLocalization/wiki/How-to-translate-text-components)
 5. [How to get translation in custom scripts](https://github.com/RodionLodza/SimpleLocalization/wiki/How-to-get-translation-in-custom-scripts)
 6. [Runtime changing language](https://github.com/RodionLodza/SimpleLocalization/wiki/Runtime-changing-language)
-7. Testing translations
+7. [Testing translations](https://github.com/RodionLodza/SimpleLocalization/wiki/Testing-translations)
