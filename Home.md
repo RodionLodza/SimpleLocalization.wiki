@@ -1,3 +1,4 @@
+![0](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/logo.png)
 ## About plugin
 Plugin for localizing Unity projects using Google Tables. It can translate Text components, TextMeshPro, and receive localized strings in custom scripts. Has flexible customization.
 
