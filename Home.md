@@ -1,5 +1,5 @@
 ## About plugin
-Plugin for localizing projects in Unity using Google Tables. It can translate Text components, TextMeshPro, and receive localized strings in custom scripts. Has flexible customization.
+Plugin for localizing Unity projects using Google Tables. It can translate Text components, TextMeshPro, and receive localized strings in custom scripts. Has flexible customization.
 
 ## Features
 1. Automatic translation of Text, TextMeshPro components
