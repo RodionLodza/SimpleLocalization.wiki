@@ -4,6 +4,8 @@ Download [SimpleLocalization.unitypackage](https://github.com/RodionLodza/Simple
 ## Configuration
 After importing the plugin into your project, you need to configure the plugin. To do this, open the editor window `Tools\SimpleLocalizator`. Editor window has four tabs: Settings, Loading, Parsing, Testing.
 
+![0](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/open-editor-window.png)
+
 ### Settings tab
 In the settings tab, you need:
 * Set links to Google Docs with translations (documents must be shared).
@@ -13,7 +15,7 @@ In the settings tab, you need:
 
 **Don't forget to save all settings**. The settings are saved in the `LocalizatorSettings.json` file in the resources folder.
 
-![0](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/settings_tab.png)
+![1](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/settings_tab.png)
 
 
 ### Loading tab
@@ -21,7 +23,7 @@ In loading tab you can download translations (development or release sheet) manu
 
 **Important!** If you are using `Downloading type` as `Manual In Editor` you need download the translations before using the localizator.
 
-![1](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/loading_tab.png)
+![2](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/loading_tab.png)
 
 ### Initialization
 It is necessary to initialize the localizer at the beginning of the game by calling `Localizator.Initialize()` (loading scenes are best place to do it).
