@@ -1,4 +1,5 @@
-On the Settings tab, you can configure `PreprocessBuildDownloadingType`.
+On the Settings tab, you can configure `PreprocessBuildDownloadingType` ([about Unity preprocess](https://docs.unity3d.com/ScriptReference/Build.IPreprocessBuildWithReport.OnPreprocessBuild.html)).
+
 There are several preprocess build downloading typies:
 1. **NotUse** - translations are not downloaded before building.
 2. **OnlyDevelopmentBuild** - translations are downloaded only for the development version.
