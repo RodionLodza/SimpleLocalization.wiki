@@ -8,7 +8,7 @@ You can choose case type of localized string.
 * Capitalize
 * Lowercase
 
-**Example:**
+### Example
 ```c#
 using SimpleLocalization;
 using UnityEngine.UI;
