@@ -5,6 +5,6 @@ There are several preprocess build downloading typies:
 3. **OnlyReleaseBuild** - translations are downloaded only for the release version.
 4. **AnyBuild** - translations are downloaded for any build.
 
-**Important!** Localizator uses different links of google tables for release and development versions. For example, if you are building a development build, then only the translations will be downloaded via the dev link.
+**Important!** Localizator uses different links of google tables for release and development versions. For example, if you are building a development build, then only the translations will be downloaded via the development link.
 
 ![0](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/settings_tab.png)
