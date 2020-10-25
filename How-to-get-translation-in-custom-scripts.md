@@ -1,6 +1,6 @@
 You can get a localized string by key in your scripts. Localizator has several methods for getting localized string.
-* `Translate(string key, CaseType caseType = CaseType.Default)` - return translated text by key for current language.
-* `Translate(string key, SystemLanguage language, CaseType caseType = CaseType.Default)` - return translated text by key for specific language.
+* `Localizator.Translate(string key, CaseType caseType = CaseType.Default)` - return translated text by key for current language.
+* `Localizator.Translate(string key, SystemLanguage language, CaseType caseType = CaseType.Default)` - return translated text by key for specific language.
 
 You can choose case type of localized string.
 * Default (as in localization file)
