@@ -5,6 +5,6 @@ There are several types of downloads:
 * **AutoOnDevice** - translations are downloaded automatically in the builded application on device.
 * **Always** - translations are downloaded both in the Editor and on the device.
 
-**Important!** Localizator uses different links of google tables for release and development versions. For example, if you are building a development build, then only the translations will be downloaded via the dev link.
+**Important!** Localizator uses different links of google tables for release and development versions. For example, if you are run a development version, then only the translations will be downloaded via the development link.
 
 ![0](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/settings_tab.png)
