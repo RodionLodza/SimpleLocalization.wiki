@@ -22,3 +22,17 @@ In loading tab you can download translations (development or release sheet) manu
 **Important!** If you are using `Downloading type` as `Manual In Editor` you need download the translations before using the localizator.
 
 ![1](https://github.com/RodionLodza/SimpleLocalization/blob/master/WikiImages/loading_tab.png)
+
+### Initialization
+It is necessary to initialize the localizer at the beginning of the game by calling `Localizator.Initialize()` (loading scenes are best place to do it).
+For example:
+
+```c#
+public class LoadingSceneController : MonoBehaviour
+{
+    private void Start()
+    {
+        Localizator.Initialize();
+    }
+}
+```
