@@ -1,5 +1,14 @@
-You can get a localized string by key in your scripts. To do this -  call the method `Localizator.Translate("someKey")`.
+You can get a localized string by key in your scripts. Localizator has several methods for getting localized string.
+* `Translate(string key, CaseType caseType = CaseType.Default)` - return translated text by key for current language.
+* `Translate(string key, SystemLanguage language, CaseType caseType = CaseType.Default)` - return translated text by key for specific language.
 
+You can choose case type of localized string.
+* Default (as in localization file)
+* Uppercase
+* Capitalize
+* Lowercase
+
+**Example:**
 ```c#
 using SimpleLocalization;
 using UnityEngine.UI;
