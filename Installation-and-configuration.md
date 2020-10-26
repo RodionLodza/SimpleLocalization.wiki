@@ -11,7 +11,7 @@ In the settings tab, you need:
 * Set links to Google Docs with translations (documents must be shared).
 * Configure the timeout for downloading files with translations (5 seconds is good).
 * Configure the type of translation `Downloading type` in the game. You can read more about this [on this page](https://github.com/RodionLodza/SimpleLocalization/wiki/Customize-download-behavior).
-* Configure the type of translation `Downloading type when building a project` (preprocess). You can read more about this [on this page](https://github.com/RodionLodza/SimpleLocalization/wiki/Customize-build-behavior).
+* Configure the type of translation `Preprocess Build Downloading Type` (preprocess). You can read more about this [on this page](https://github.com/RodionLodza/SimpleLocalization/wiki/Customize-build-behavior).
 
 **Don't forget to save all settings**. The settings are saved in the `LocalizatorSettings.json` file in the resources folder.
 
